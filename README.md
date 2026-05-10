@@ -25,7 +25,7 @@
 
 ## About
 
-I am a graduate student in **Environmental Engineering at Cornell University** (M.Sc. expected May 2026, minor in Data Analytics & AI), working in [Dr. April Gu's lab](https://www.engineering.cornell.edu/people/april-gu/) on machine vision and data analytics for wastewater process optimization. My current field study is at **DC Water's Blue Plains AWWTP** — the largest advanced wastewater treatment plant in the world — where I am building a computer-vision soft sensor for sludge-cake quality on belt filter presses, in collaboration with [Dr. Haydée De Clippeleir](https://www.dcwater.com/person/dr-haydee-de-clippeleir).
+I am a graduate student in **Environmental Engineering at Cornell University** (M.Sc. expected May 2026, minor in Data Analytics & AI), working in [Dr. April Gu's lab](https://www.engineering.cornell.edu/people/april-gu/) on machine vision and data analytics for wastewater process optimization. My current field study is at a major US municipal wastewater treatment utility, where I am building a computer-vision soft sensor for sludge-cake quality on belt filter presses, in collaboration with **Dr. Haydée De Clippeleir** (industry collaborator).
 
 Before Cornell I was a Civil Engineer (BUET, 2018–2023), where my undergraduate thesis on the network-science of road vulnerability under flooding was awarded the BUET RISE grant and selected for full-paper submission to *Progress in Disaster Science* (Q1, IF 7.68).
 
@@ -37,14 +37,16 @@ This GitHub is where my **research-grade ML pipelines, statistical analyses, and
 
 > ### [SludgeVision](https://github.com/IrfanKarim352/wastewater-sludge-image-classification-cloud-gpus) &mdash; deep-learning soft sensor for sludge-cake quality
 >
-> A reproducible image-classification pipeline that benchmarks six modern CV architectures (FastViT, EfficientNet-V2, MobileNet-V3, EfficientFormerV2, DeepTEN-ResNet, Sparse-AE CNN) on a real industrial sensing problem at DC Water Blue Plains AWWTP, with multi-seed statistics and Modal cloud-GPU orchestration.
+> A reproducible image-classification pipeline that benchmarks six modern CV architectures (FastViT, EfficientNet-V2, MobileNet-V3, EfficientFormerV2, DeepTEN-ResNet, Sparse-AE CNN) on a real industrial sensing problem at a partner wastewater treatment utility, with multi-seed statistics and Modal cloud-GPU orchestration.
 >
-> | What | Result |
+> | What | Representative result |
 > |---|---:|
-> | Holdout macro-F1 (FastViT-S12, n = 636) | **0.78** |
+> | Holdout macro-F1 (FastViT-S12) | **0.78** |
 > | Too-Wet recall (the safety-critical class) | **0.81** |
 > | Full 60-run sweep cost on Modal T4s | **~$3** |
 > | CPU inference (Apple Silicon, batch 1) | **< 50 ms** |
+>
+> *Numbers are representative results from a private case-study dataset that is not distributed with the repository.*
 >
 > Includes pre-registered Friedman + Nemenyi + Holm-Bonferroni statistical protocol, ONNX/TorchScript export, three runtime modes (local / Colab / Modal), a public synthetic-data quickstart, and a CI leak-guard that blocks any private data from entering the repo.
 >
@@ -54,7 +56,7 @@ This GitHub is where my **research-grade ML pipelines, statistical analyses, and
 
 ## What I work on
 
-**🌿 Environment.** Wastewater process engineering and resource recovery, with a focus on biosolids dewatering, polymer/conditioner optimisation, and the fluid-mechanics and microbiology that drive belt-filter-press performance. Field experience at DC Water Blue Plains. Adjacent interests: water quality, GIS-based hazard mapping, and climate resilience of infrastructure.
+**🌿 Environment.** Wastewater process engineering and resource recovery, with a focus on biosolids dewatering, polymer/conditioner optimisation, and the fluid-mechanics and microbiology that drive belt-filter-press performance. Field experience at a major US municipal wastewater utility. Adjacent interests: water quality, GIS-based hazard mapping, and climate resilience of infrastructure.
 
 **📊 Data.** Process-data wrangling at municipal-utility scale (SCADA exports, lab assays, operator logs), time-series alignment across hourly / daily / weekly resolutions, statistical analysis with non-parametric tests (Friedman, Nemenyi, Wilcoxon, Holm-Bonferroni), bootstrap confidence intervals, mixed-effects sensitivity analysis, and exploratory + publication-quality visualisation in Python and R.
 
